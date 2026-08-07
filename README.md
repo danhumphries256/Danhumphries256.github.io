@@ -1,4 +1,3 @@
-# Danhumphries256.github.io
 <!DOCTYPE html>
 <html>
 <body>
