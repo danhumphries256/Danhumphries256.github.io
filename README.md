@@ -13,6 +13,11 @@
 
 <p>Below are a list of activity gift cards we would love. Once you have followed the link please pop the listed email </p>
 
+<button type="button" onclick="alert('Thanks!!')">Couples Massage</button>
+
+<button type="button" onclick="alert('Thanks!!')">Cocktail Class</button>
+
+<button type="button" onclick="alert('Thanks!!')">Dinner for 2</button>
 
 </body>
 </html>
